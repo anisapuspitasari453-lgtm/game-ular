@@ -1,0 +1,67 @@
+
+          body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f8ff; /* Warna latar belakang */
+    font-family: 'Arial', sans-serif;
+}
+
+.game-container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #4682b4; /* Warna judul */
+}
+
+canvas {
+    background-color: #add8e6; /* Warna latar belakang canvas */
+    border: 5px solid #4682b4;
+    border-radius: 10px;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.controls p {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+#startButton, #stopButton {
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+#startButton {
+    background-color: #32cd32; /* Warna hijau cerah */
+    color: white;
+}
+
+#startButton:hover {
+    background-color: #2e8b57;
+}
+
+#stopButton {
+    background-color: #ff6347; /* Warna merah muda */
+    color: white;
+    margin-left: 10px;
+}
+
+#stopButton:hover {
+    background-color: #dc143c;
+}
